@@ -66,7 +66,9 @@ See [Known limitations](#known-limitations) for what does not work.
 
 ## Installing the Ubuntu package
 
-For Ubuntu / Kubuntu 24.04 (amd64), download `amaya_<version>_amd64.deb`
+There are packages for Ubuntu / Kubuntu 24.04 (11.4.7+modern5) and 26.04
+(11.4.7+modern6), both amd64; the source code is the same.  For your
+version, download `amaya_<version>_amd64.deb`
 from the [Releases](https://github.com/jmcruzGH/amaya-modern/releases) page,
 then:
 
